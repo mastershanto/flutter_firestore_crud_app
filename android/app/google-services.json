@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "133901812138",
+    "firebase_url": "https://construction-calculator-746e7-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "construction-calculator-746e7",
+    "storage_bucket": "construction-calculator-746e7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133901812138:android:98e1b874fad5fd49e7ebd3",
+        "android_client_info": {
+          "package_name": "com.example.firestore_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEyEp7L0TYDFLmEUQ8rXFxJl5snRoO-VM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133901812138:android:040171880547eb23e7ebd3",
+        "android_client_info": {
+          "package_name": "com.example.fs_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEyEp7L0TYDFLmEUQ8rXFxJl5snRoO-VM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
